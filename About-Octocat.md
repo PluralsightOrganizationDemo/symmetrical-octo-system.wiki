@@ -1,6 +1,6 @@
-#Welcome to the symmetrical-octo-system wiki!
+# Welcome to the symmetrical-octo-system wiki!
 
-##I love the Octocat.
+## I love the Octocat.
 
 Isn't it great that we have one.
 See it up in the top left.Hello octocat.
